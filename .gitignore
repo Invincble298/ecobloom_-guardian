@@ -1,0 +1,7 @@
+venv/
+.env
+__pycache__/
+*.pyc
+backend/ml/saved_models/*.pkl
+*.egg-info/
+.DS_Store
